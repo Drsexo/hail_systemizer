@@ -1,7 +1,7 @@
 # Changelog
 
-## v2026.11.29 - 2026-11-29 11:09 UTC
+## v2026.12.13 - 2026-12-13 16:46 UTC
 
-- Hail version: v1.11.0-8a3b653
-- Hail APK: [8a3b653](https://github.com/aistra0528/Hail/commit/8a3b653cb37009c7348c593392b06e8fd4a322b5)
-- Workflow run: [#530](https://github.com/aistra0528/Hail/actions/runs/45913370577)
+- Hail version: v1.11.0-6aee8df
+- Hail APK: [6aee8df](https://github.com/aistra0528/Hail/commit/6aee8df8abfa3c7a7214d4f6a90fbf5528a3b07c)
+- Workflow run: [#532](https://github.com/aistra0528/Hail/actions/runs/49100525860)
